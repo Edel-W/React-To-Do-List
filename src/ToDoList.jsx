@@ -1,5 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
+import { setItem } from './LocalStorage';
+import { getItem } from './LocalStorage';
 
 function EditCard({ task, onSave, onCancel }) {
     const [editTask, setEditedTask] = useState(task);
@@ -23,7 +25,10 @@ function EditCard({ task, onSave, onCancel }) {
 function ToDoList() {
 
     const [task, setTask ] = useState('')
-    const [taskList, setTaskList] = useState([])
+    const [taskList, setTaskList] = useState( () => {
+        const item = getItem('task')
+       
+    })
     const [editingIndex, setEditingIndex] = useState(null)
 
     function addNewTask () {

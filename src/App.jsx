@@ -1,10 +1,15 @@
+import { useState } from "react"
 import ToDoList from "./ToDoList"
+import PomodoroTimer from "./PomodoroTimer"
 
 function App() {
 
+  const [showSettings, setShowSettings] = useState()
+
   return (
     <>
-      <ToDoList />
+      <PomodoroTimer />
+      {/* <ToDoList /> */}
     </>
   )
 }
