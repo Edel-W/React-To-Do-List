@@ -1,0 +1,69 @@
+* {
+    background-color: #d2efce;
+}
+
+.timer  {
+    color: #013237;
+    
+}
+
+.start-button, .reset-button, .pause-button{
+    color: #4CA771
+}
+
+.presets-group{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 2rem;
+}
+
+.presets-button {
+    border: 0px;
+    border-radius: 15px;
+    background-color: #478c50;
+    padding: 5px 10px;
+    font-size: 1rem;
+    color: #ecebeb;
+}
+
+.presets-button:hover, .tasks-button:hover {
+    background-color: #57a962;
+}
+
+.presets-button:active {
+    border: 1px #60ce6f solid;
+}
+
+.presets-label {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #013237;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    gap: 0.75rem;
+    justify-content:flex-end;
+    margin-top: 1rem;
+    margin-right: 2rem;
+}
+
+.settings-button {
+    border: 0;
+    color: rgb(5, 46, 5);
+}
+
+.settings-button:hover {
+    color: #57a962;
+}
+
+.tasks-button {
+    border: 0;
+    border-radius: 20px;
+    color: #ecebeb;
+    background-color: #478c50;
+    padding: 5px 10px;
+}
